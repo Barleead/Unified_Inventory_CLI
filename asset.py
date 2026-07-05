@@ -38,8 +38,9 @@ class Asset:
     def summary(self) -> str:
         return (
             f"[{self.source}] {self.hostname} "
-            f"ip={self.ip_address or 'n/a'} so={self.os or 'n/a'}"
-            f"env={self.environment or 'n/a'} owner={self.owner_context or 'n/a'}"
+
+            f"ip={self.ip_address or 'n/a'} so={self.os or 'n/a'} "
+            f"env={self.environment or 'n/a'} owner={self.owner_context or 'n/a'} "
         )
 
     def __str__(self):
